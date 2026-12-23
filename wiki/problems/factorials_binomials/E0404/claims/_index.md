@@ -4,7 +4,7 @@ desc: The 4 claim pages of Problem 404, one per claimant's result; the problem's
 tags: []
 sources: []
 created: 2026-10-07T19:40:10Z
-updated: 2026-12-23T02:05:00Z
+updated: 2026-12-23T17:15:00Z
 ---
 
 # problems/factorials_binomials/E0404/claims
