@@ -71,7 +71,7 @@ no statement file for the problem, and the community database lists it as not
 formalized. Lean certificates of particular values of $f$ are linked from
 Kitamura's claim pages, and
 [[problems/factorials_binomials/E0404/claims/2026_12_22_wang|Wang 2026]] links
-a 18-module Lean 4 + Mathlib development covering the density-1 $p=2$
+a 19-module Lean 4 + Mathlib development covering the density-1 $p=2$
 finiteness, $K_2$ fractal geometry, phase-transition, superpolynomial
 lower-bound, and fixed-offset Question 3 reduction results recorded on its
 claim page; this corpus has not built any of them.
