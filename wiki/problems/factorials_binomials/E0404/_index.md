@@ -11,7 +11,7 @@ tags:
 status: open
 claim: none
 created: 2026-09-04T09:17:27Z
-updated: 2026-12-23T17:15:00Z
+updated: 2026-12-25T02:00:00Z
 ---
 
 # Problem 404
@@ -50,10 +50,13 @@ pending partial claim in Lean 4 proving power-saving zero measure and density-1
 finiteness at $p=2$, a Cantor-space embedding, uncountability, and lower
 Minkowski dimension $\underline{\dim}_B(K_2) \ge (\log_2 6)/4$ for $K_2$,
 nowhere-denseness of $K_p$ for all primes $p$, superpolynomial fixed-start lower
-bounds for large odd primes, and the two-sided $p$-adic phase transition, while
-leaving Question 3 and $K_2 \cap \mathbb{Z}_{>0} = \emptyset$ open. The
-September 2025 comments in the thread are posts without a manuscript and have no
-claim page.
+bounds for large odd primes, the two-sided $p$-adic phase transition, and
+Question-2 structural function-behavior theorems (exact level-set densities, the
+first odd-prime spectral gap $f(a,7) \ne v_7(a!) + 2$, sub-polynomial upper and
+density-1 $\log_2 p$ lower bounds on frozen classes $|\Phi_p|$, and multi-prime
+CRT independence), while leaving Question 3 and
+$K_2 \cap \mathbb{Z}_{>0} = \emptyset$ open. The September 2025 comments in the
+thread are posts without a manuscript and have no claim page.
 
 **Source.** [erdosproblems.com/404](https://www.erdosproblems.com/404), accessed
 2026-09-04. Cite as: T. F. Bloom, Erdős Problem #404,
@@ -71,10 +74,10 @@ no statement file for the problem, and the community database lists it as not
 formalized. Lean certificates of particular values of $f$ are linked from
 Kitamura's claim pages, and
 [[problems/factorials_binomials/E0404/claims/2026_12_22_wang|Wang 2026]] links
-a 33-module Lean 4 + Mathlib development covering the density-1 $p=2$
+a 34-module Lean 4 + Mathlib development covering the density-1 $p=2$
 finiteness, $K_2$ fractal geometry, phase-transition, superpolynomial
-lower-bound, and fixed-offset Question 3 reduction results recorded on its
-claim page; this corpus has not built any of them.
+lower-bound, Question-2 function-behavior, and fixed-offset Question 3 reduction
+results recorded on its claim page; this corpus has not built any of them.
 
 ## Current assessment
 
